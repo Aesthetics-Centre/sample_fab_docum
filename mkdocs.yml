@@ -7,7 +7,7 @@
 #   3. Open http://127.0.0.1:8000
 # ============================================================
 
-site_name: The prototype         # ← Change to your name / project
+site_name: The prototype      # ← Change to your name / project
 site_url: https://yourusername.github.io/yourrepo/  # ← Change: https://<username>.github.io/<repo>/
 site_description: A documentation about myself
 site_author: Jurmey Rigsel                   # ← Change to your name
