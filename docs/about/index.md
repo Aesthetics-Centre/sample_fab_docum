@@ -1,5 +1,5 @@
 ---
-title: About Me
+
 ---
 
 # About Me
@@ -20,7 +20,7 @@ title: About Me
      4. Replace YOUR_FILE_ID below
      ──────────────────────────────────────────────────────── -->
 
-<img class="profile-photo" src="https://drive.google.com/thumbnail?id=1u1_Mebw0WiAgEy98OZ64ls9IW0oCBlAh&sz=w400" alt="Profile Photo">
+<img class="profile-photo" src="https://drive.google.com/thumbnail?1mwou2qHs1v0Sy84p8nJ_N64OChc9vvjL&sz=w400" alt="Profile Photo">
 
 
 <div class="profile-info" markdown>
@@ -29,7 +29,7 @@ title: About Me
 
 **Title / Role** — student
 
-> _"Add your favorite quote or personal tagline here."_
+> _"The future of the young is infinite."_
 
 A short paragraph about yourself. Describe who you are, what you're passionate about,
 and what drives you. Keep it personal and authentic — this is your space!
